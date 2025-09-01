@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step02_Selector5.html</title>
+    <style>
+        /* .container의 자손 중에서 p선택 */
+        .container p {
+            background-color: hotpink;
+        }
+        /* .container의 자식 중에서 p선택 */
+        .container > p {
+            color: lemonchiffon;
+        }
+        .container .sub p {
+            color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ullam velit ducimus, obcaecati aliquam quibusdam natus doloremque itaque nam. Dignissimos, possimus iste non ipsa blanditiis harum sapiente mollitia ad praesentium?</p>
+        <div class="sub">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit inventore fuga illo iste delectus sapiente ullam numquam, voluptas, obcaecati magni culpa, esse veniam quidem eveniet in modi officiis debitis aspernatur.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step04_PseudoClass2.html</title>
+    <style>
+        p::first-letter {
+            font-weight: bold; /* 글자 굵기 */
+            color: red;
+        }
+        #one::first-line {
+            background-color: yellow;
+        }
+        .quote:before {
+            content: '안녕!';
+            color: red;
+        }
+        .quote:after {
+            content: '잘가!';
+            color: blue;
+        }
+        div p:first-child {
+            color: green;
+        }
+        div p:last-child {
+            color: aquamarine;
+        }
+        div p:nth-child(4) {
+            color: darkorchid;
+        }
+        /* div p:nth-child(2n+1) {
+            color: blueviolet;
+        }
+        div p:nth-child(2n) {
+            color: aqua;
+        } */
+    </style>
+</head>
+<body>
+    <div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi incidunt rerum autem illum! Illum optio quae fugiat obcaecati, totam odio aliquid, ipsa deserunt minus, accusamus vero! Magnam ducimus optio nam?</p>
+        <p id="one">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi incidunt rerum autem illum! Illum optio quae fugiat obcaecati, totam odio aliquid, ipsa deserunt minus, accusamus vero! Magnam ducimus optio nam?</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi incidunt rerum autem illum! Illum optio quae fugiat obcaecati, totam odio aliquid, ipsa deserunt minus, accusamus vero! Magnam ducimus optio nam?</p>
+        <p class="quote">천리길도</p>
+        <p class="quote">한걸음</p>
+        <p class="quote">부터</p>
+        <p class="quote">천리길도</p>
+        <p class="quote">한걸음</p>
+        <p class="quote">부터</p>
+    </div>
+</body>
+</html>

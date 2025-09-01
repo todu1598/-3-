@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step02_Selector2.html</title>
+    <style>
+        .animals.friends {
+            background-color: black;
+            color: white;
+        }
+        /*
+            선택자를 붙여서 쓰면 AND조건으로 요소 선택  
+        
+            div.animals => div태그이면서 클래스명이 animals
+            .a.b => 클래스명이 a이면서 클래스명이 b
+            div.a.b => div 태그이면서 클래스명이 a와 b
+        */
+    </style>
+</head>
+<body>
+    <div class="animals friends">
+        <h2>Dog</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora deleniti optio qui accusamus consequuntur quo, modi consequatur aliquid id. Aliquid voluptates consequuntur vitae quia sequi odit impedit facilis commodi quae.</p>
+    </div>
+    <div class="animals">
+        <h2>Cat</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora deleniti optio qui accusamus consequuntur quo, modi consequatur aliquid id. Aliquid voluptates consequuntur vitae quia sequi odit impedit facilis commodi quae.</p>
+    </div>
+    <div class="friends">
+        <h2>Hamster</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora deleniti optio qui accusamus consequuntur quo, modi consequatur aliquid id. Aliquid voluptates consequuntur vitae quia sequi odit impedit facilis commodi quae.</p>
+    </div>
+    <p class="animals">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet velit impedit sapiente quam aliquid pariatur soluta nulla officia, exercitationem qui error maxime dolores harum praesentium odio facilis modi magni labore.</p>
+</body>
+</html>
